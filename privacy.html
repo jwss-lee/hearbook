@@ -53,193 +53,840 @@
   hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 8px; }
   code { font-size: .9em; background: var(--card); padding: 1px 5px; border-radius: 4px; }
   footer { color: var(--muted); font-size: .85rem; margin-top: 48px; }
+  .tbl { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 12px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--card); white-space: nowrap; }
+  h4 { font-size: 1rem; margin: 22px 0 6px; }
+  h3[id] { scroll-margin-top: 12px; }
 </style>
 </head>
 <body>
 <main>
 <header>
-  <h1>Hearbook 개인정보 처리방침<br><span style="font-weight:500">Privacy Policy</span></h1>
-  <p class="meta">시행일 · Effective date: 2026-11-25</p>
+  <h1>Hearbook 개인정보처리방침<br><span style="font-weight:500">Privacy Policy</span></h1>
+  <p class="meta">시행일 · Effective date: 2026-12-18</p>
   <nav class="lang">
     <a href="#ko" hreflang="ko">한국어</a>
     <a href="#en" hreflang="en">English</a>
+    <a href="#rights">삭제 요청</a>
+    <a href="#rights-en">Deletion requests</a>
     <a href="index.html">지원 · Support</a>
   </nav>
 </header>
 
-<!-- ===================== 한국어 ===================== -->
 <section id="ko" lang="ko">
 <h2>한국어</h2>
-
-<div class="summary">
-  <strong>요약</strong>
-  <ul>
-    <li>Hearbook에는 서버가 없습니다. 개발자는 이용자의 개인정보를 수집하지 않습니다.</li>
-    <li>계정·로그인이 없고, 광고·사용 분석·추적 도구를 넣지 않았습니다.</li>
-    <li>책과 읽은 기록은 이용자의 기기와 이용자 본인의 iCloud에만 저장됩니다.</li>
-    <li>읽어 주기와 글자 인식은 모두 기기 안에서 이루어지며, 책의 글을 인터넷으로 보내지 않습니다.</li>
-  </ul>
-</div>
-
-<p>이 방침은 개인 개발자 JEAWOO LEE(이하 “개발자”)가 만든 iPhone·iPad·Apple Watch 앱 “Hearbook(히어북)”(이하 “앱”)에 적용됩니다.</p>
-
-<h3>1. 수집하는 개인정보</h3>
-<p>개발자는 앱을 통해 어떠한 개인정보도 수집·저장·전송하지 않습니다. 앱에는 개발자가 운영하는 서버가 없고, 회원 가입이나 로그인이 없으며, 광고, 사용 분석(애널리틱스), 추적(트래킹) 도구나 외부 SDK를 넣지 않았습니다. 앱은 이용자를 다른 회사의 앱이나 웹사이트에 걸쳐 추적하지 않습니다.</p>
-<p>예외는 이용자가 스스로 개발자에게 연락하는 경우뿐입니다(아래 7항).</p>
-
-<h3>2. 기기 안에 저장되는 정보</h3>
-<p>앱이 제 기능을 하기 위해 다음 정보를 이용자의 기기 안에 저장합니다. 이 정보는 개발자에게 전송되지 않습니다.</p>
 <ul>
-  <li>이용자가 가져온 책 파일(TXT, EPUB, PDF, 만화·그림 파일)</li>
-  <li>서재 목록, 읽은 위치, 책갈피, 형광펜·메모, 폴더 구성</li>
-  <li>화면·읽어 주기 설정, 발음 사전, 읽지 않을 문구</li>
-  <li>오늘 사용한 무료 읽어 주기 시간(하루 1시간 무료 계산용)과 평생 이용권 보유 여부</li>
-  <li>앱 오류 기록: iOS(MetricKit)가 앱에 전달하는 오류·멈춤 진단 정보와 최근 읽어 주기 기록. 최근 것만 기기 안에 보관하며, 이용자가 “문제 보내기”를 할 때만 보고서에 들어갑니다.</li>
+<li>시행일: 2026년 12월 18일</li>
+<li>적용 대상: Android 앱 “Hearbook(히어북)”(패키지 <code>com.jwss.hearbook</code>)과 iPhone·iPad·Apple Watch 앱 “Hearbook”(이하 “앱”)</li>
 </ul>
-<p>앱을 삭제하면 기기 안의 정보는 함께 삭제됩니다.</p>
-
-<h3>3. iCloud 동기화</h3>
+<h3>요약</h3>
 <ul>
-  <li>서재 목록, 읽은 위치, 책갈피, 형광펜·메모, 설정은 이용자 본인의 iCloud 계정(CloudKit 개인 데이터베이스와 iCloud 키-값 저장소)을 통해 같은 Apple ID를 쓰는 기기 사이에서 맞춰집니다.</li>
-  <li>서재에 추가한 웹 만화·웹소설 바로가기(이름과 주소)도 서재 목록에 포함되어 함께 동기화됩니다. 최근 본 웹 페이지 기록과 저장한 번역은 기기에만 남고 동기화되지 않습니다.</li>
-  <li>책 파일은 기본적으로 기기에만 있습니다. 이용자가 설정 &gt; 동기화에서 “책 파일도 iCloud에 올리기”를 켠 경우에만 이용자 본인의 iCloud Drive에 올라가며, 끄면 기기로 되돌리고 iCloud에서 지웁니다.</li>
-  <li>이 정보는 Apple이 운영하는 이용자 본인의 iCloud 공간에 저장되며, 개발자는 이를 열람하거나 접근할 수 없습니다. iCloud에 저장된 정보의 처리는 Apple의 개인정보 처리방침과 iCloud 이용약관을 따릅니다.</li>
-  <li>iPhone 설정 &gt; [이름] &gt; iCloud에서 Hearbook의 iCloud 사용을 끄거나, iCloud 저장 공간 관리에서 Hearbook 데이터를 삭제할 수 있습니다.</li>
+<li>앱에는 운영자가 운영하는 서버가 없고, 회원 가입·로그인이 없습니다.</li>
+<li>광고, 사용 분석(애널리틱스), 추적 도구를 넣지 않았습니다.</li>
+<li>이용자가 불러온 소설·만화·동영상 파일과 읽은 기록은 이용자의 기기 안(iOS는 이용자 본인의 iCloud 포함)에만 저장되며, 운영자에게 전송되지 않습니다.</li>
+<li>읽어 주기(TTS), 글자 인식, 만화 번역, 동영상 자막 받아쓰기·번역은 기기 안에서 처리합니다. 다만 Android에서 이용자가 「인터넷이 필요한 목소리」를 고르면 그 음성 엔진 제공자(예: Google)가 읽을 글을 받아 처리할 수 있습니다(4항).</li>
+<li>운영자가 이용자 정보를 받는 경우는 이용자가 스스로 「문제 보내기」나 이메일·전화로 연락할 때뿐입니다(2항).</li>
 </ul>
-
-<h3>4. 기기 안에서 처리되는 기능</h3>
+<h3>1. 운영자 정보</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>상호</td>
+<td>제우스(ZEUS)</td>
+</tr>
+<tr>
+<td>개발자명</td>
+<td>ZEUS Soft</td>
+</tr>
+<tr>
+<td>대표</td>
+<td>이제우(LEE JEAWOO)</td>
+</tr>
+<tr>
+<td>사업자등록번호</td>
+<td>245-01-04227</td>
+</tr>
+<tr>
+<td>주소</td>
+<td>(13588) 경기도 성남시 분당구 중앙공원로 53, 123동 201호</td>
+</tr>
+<tr>
+<td>문의</td>
+<td><a href="mailto:giveing7777@gmail.com">giveing7777@gmail.com</a> / <a href="tel:+821058904282">+82 10-5890-4282</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 처리하는 개인정보 항목과 수집 방법</h3>
+<h4>2-1. 운영자가 수집하는 정보</h4>
+<p>운영자는 앱을 통해 이용자의 개인정보를 자동으로 수집하지 않습니다. 예외는 이용자가 스스로 보내는 아래 정보뿐입니다.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>언제</th>
+<th>항목</th>
+<th>수집 방법</th>
+<th>필수 여부</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>이용자가 앱의 「문제 보내기」로 보고서를 보낼 때</td>
+<td>이용자의 이메일 주소(메일 앱이 보내는 발신 주소), 이용자가 쓴 문제 설명, 기기 모델, OS 버전, 앱 버전, 서재의 책 수, 남은 저장 공간, 화면 언어, 이용권 종류, 그리고 이용자가 고른 경우 앱 오류 기록(앱이 꺼지거나 멈춘 기록)과 최근 앱 동작 기록</td>
+<td>앱이 보고서 파일을 기기 안에서 만들어 이용자의 메일 앱(또는 이용자가 고른 공유 방법)에 넘깁니다. 이용자가 직접 보내야 전송됩니다.</td>
+<td>선택</td>
+</tr>
+<tr>
+<td>이용자가 이메일·전화로 문의할 때</td>
+<td>이메일 주소 또는 전화번호, 문의 내용</td>
+<td>이용자가 직접 보냄</td>
+<td>선택</td>
+</tr>
+</tbody>
+</table></div>
 <ul>
-  <li><strong>읽어 주기</strong>: iOS·watchOS에 들어 있는 Apple 음성 합성으로 기기 안에서 읽습니다. 소리 효과와 글 다듬기도 기기 안에서 처리합니다. 이용자가 허락한 경우 “내 목소리(Personal Voice)”를 쓸 수 있으며, 이 역시 기기 안에서만 쓰입니다.</li>
-  <li><strong>글자 인식·만화 칸 찾기</strong>: 그림에서 글자를 뽑거나 만화 칸·말풍선을 찾는 일은 Apple의 기기 내 기능으로 처리합니다.</li>
-  <li><strong>Face ID 잠금</strong>: 이용자가 잠근 책·폴더를 열 때 iOS가 본인 확인을 하고, 앱은 성공·실패 결과만 받습니다. 얼굴·지문 정보는 앱이 받지 않습니다.</li>
-  <li><strong>Apple Watch</strong>: 리모컨 명령, 이용자가 보낸 책과 읽은 위치는 짝지은 iPhone과 Apple Watch 사이에서 Apple의 기기 간 통신으로 직접 오가며, 개발자에게 전송되지 않습니다.</li>
+<li>보고서에는 읽던 책의 제목·본문이나 파일 이름을 넣지 않도록 만들었습니다. Android 앱은 앱 동작 기록에서 한글·가나·한자 글귀를 「…」로 가립니다.</li>
+<li>보고서에 무엇이 들어갈지는 보내기 전에 이용자가 고를 수 있습니다.</li>
 </ul>
-
-<h3>5. 와이파이로 PC에서 보내기 (로컬 네트워크)</h3>
-<p>이 기능의 화면이 열려 있는 동안에만 iPhone·iPad 안에 작은 웹 서버가 켜져, 같은 와이파이(로컬 네트워크)에 있는 컴퓨터의 브라우저에서 책 파일을 받습니다. 인터넷이나 외부 서버를 거치지 않으며, 화면을 닫으면 서버가 꺼집니다. 기본으로 화면에 표시되는 일회용 4자리 숫자를 입력해야 파일을 보낼 수 있습니다. iOS의 “로컬 네트워크” 권한은 이 기능에만 사용합니다.</p>
-
-<h3>6. 파일 가져오기와 연결된 폴더</h3>
-<p>앱은 이용자가 iOS “파일” 화면에서 직접 고르거나 연결한 파일·폴더에만 접근합니다. iCloud Drive, Google Drive, OneDrive, NAS 등 다른 저장소의 파일은 해당 서비스의 앱이 iOS에 제공하는 방식으로 열리며, 그 서비스에서의 정보 처리는 각 제공자의 방침을 따릅니다.</p>
-
-<h3>7. 문제 보내기와 문의</h3>
+<h4>2-2. 기기 안에만 저장되는 정보 (운영자에게 전송되지 않음)</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>용도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>이용자가 불러온 책·만화·그림 파일(TXT, EPUB, PDF, 만화 압축 파일 등)</td>
+<td>읽기·읽어 주기</td>
+</tr>
+<tr>
+<td>서재 목록, 읽은 위치, 책갈피, 형광펜·메모, 폴더 구성, 최근 본 책</td>
+<td>이어 읽기</td>
+</tr>
+<tr>
+<td>화면·읽어 주기 설정, 발음 사전, 번역 용어집</td>
+<td>앱 설정</td>
+</tr>
+<tr>
+<td>기기 안에서 만든 무작위 기기 식별값과 기기 이름(기기 설정 이름 또는 모델명)</td>
+<td>읽은 위치를 기기별로 구분</td>
+</tr>
+<tr>
+<td>동영상 목록(원본 파일 위치, 이름, 길이, 크기, 이어 보기 위치, 내용 지문)과 만든 자막·번역</td>
+<td>동영상 자막</td>
+</tr>
+<tr>
+<td>웹 만화·웹 페이지 바로가기와 최근 방문 주소, 앱 안 브라우저의 쿠키</td>
+<td>웹 만화 보기, 새 화 확인</td>
+</tr>
+<tr>
+<td>만화 번역 결과</td>
+<td>같은 내용을 다시 번역하지 않도록</td>
+</tr>
+<tr>
+<td>오늘 쓴 무료 시간, 처음 사용일, 이용권 보유 여부</td>
+<td>무료 시간·이용권 확인</td>
+</tr>
+<tr>
+<td>앱 오류 기록</td>
+<td>이용자가 「문제 보내기」에 넣을 때만 사용</td>
+</tr>
+</tbody>
+</table></div>
 <ul>
-  <li>설정 &gt; 정보 &gt; “문제 보내기”는 기기 안에서 텍스트 파일 하나를 만들고, iOS 공유 창을 띄웁니다. 보낼지, 어디로 보낼지는 이용자가 정합니다. 앱이 자동으로 보내지 않습니다.</li>
-  <li>보고서에는 기기 모델, iOS 버전, 앱 버전, 남은 저장 공간, 서재의 책 수, 앱 오류·멈춤 기록, 최근 읽어 주기 기록(읽던 문장의 일부가 들어 있을 수 있음)과 이용자가 적은 내용이 들어갑니다. 보내기 전에 내용을 확인할 수 있습니다.</li>
-  <li>이용자가 이메일로 보고서나 문의를 보내면, 개발자는 받은 이메일 주소와 내용을 답변과 문제 해결에만 사용하고, 목적을 다하면 지체 없이 삭제합니다. 삭제를 원하면 언제든 아래 연락처로 요청할 수 있습니다.</li>
+<li>동영상 파일은 복사하지 않고 원래 자리에서 재생합니다. 앱은 이용자가 고른 파일에만 접근합니다.</li>
+<li>앱을 삭제하면 기기 안의 정보는 함께 삭제됩니다.</li>
 </ul>
-
-<h3>8. 앱 내 구입</h3>
-<p>평생 이용권 결제는 Apple의 App Store가 처리합니다. 개발자는 이용자의 이름, 연락처, 결제 수단 등 구매자 정보를 받지 않습니다. 구입 여부는 Apple StoreKit으로 기기 안에서 확인합니다. 구입·환불과 관련된 정보 처리는 Apple의 개인정보 처리방침을 따릅니다. 또한 Apple은 App Store Connect를 통해 개발자에게 판매 수, 국가별 통계와, Apple과 앱 개발자에게 정보 공유를 허락한 이용자의 집계된 사용 통계·오류 보고를 제공할 수 있습니다. 이 정보는 Apple이 수집·처리하며, 개발자는 이를 통해 개별 이용자를 식별할 수 없습니다.</p>
-
-<h3>9. 제3자 제공·처리 위탁·국외 이전</h3>
-<p>개발자는 개인정보를 수집하지 않으므로 제3자에게 제공하거나 처리를 위탁하거나 국외로 이전하지 않습니다. iCloud와 App Store를 통한 정보 처리는 이용자와 Apple 사이에서 Apple의 방침에 따라 이루어집니다.</p>
-
-<h3>10. 아동의 개인정보</h3>
-<p>앱은 아동을 포함한 누구로부터도 개인정보를 수집하지 않습니다. 만 14세 미만 아동이 개발자에게 이메일로 연락하는 경우, 개발자는 답변에 필요한 범위를 넘어 정보를 보관하지 않으며 보호자의 요청이 있으면 즉시 삭제합니다.</p>
-
-<h3>11. 이용자의 권리</h3>
-<p>앱의 정보는 이용자의 기기와 이용자 본인의 iCloud에 있으므로 이용자가 직접 확인·수정·삭제할 수 있습니다(앱 삭제, 백업 파일 관리, iCloud 저장 공간 관리). 개발자가 이메일로 받은 정보에 대해서는 열람·정정·삭제·처리 정지를 아래 연락처로 요청할 수 있습니다.</p>
-
-<h3>12. 개인정보 보호책임자와 연락처</h3>
+<h4>2-3. 이용자 본인의 클라우드에 저장되는 정보</h4>
 <ul>
-  <li>개인정보 보호책임자: JEAWOO LEE (개인 개발자)</li>
-  <li>이메일: <a href="mailto:giveing7777@gmail.com">giveing7777@gmail.com</a></li>
+<li><strong>Android</strong>: Android 기기의 백업이 켜져 있으면 앱 설정과 서재 정보(읽은 위치 등)가 이용자 본인의 Google 계정 백업에 포함될 수 있습니다. 책 원본 파일은 백업에서 뺍니다. 이 백업은 Google이 운영하며 운영자는 열람할 수 없습니다.</li>
+<li><strong>iOS</strong>: 서재 목록, 읽은 위치, 책갈피, 형광펜·메모, 설정은 이용자 본인의 iCloud(CloudKit 개인 데이터베이스와 iCloud 키-값 저장소)를 통해 같은 Apple ID를 쓰는 기기 사이에서 맞춰집니다. 책 파일은 이용자가 설정에서 「책 파일도 iCloud에 올리기」를 켠 경우에만 이용자 본인의 iCloud Drive에 올라갑니다. 이 정보는 Apple의 개인정보 처리방침을 따르며, 운영자는 열람할 수 없습니다.</li>
+<li>이용자가 직접 만드는 「백업 파일」은 이용자가 고른 곳에만 저장되며, 운영자에게 전송되지 않습니다.</li>
 </ul>
-
-<h3>13. 방침의 변경</h3>
-<p>이 방침을 바꾸는 경우 이 페이지에 새 시행일과 함께 게시합니다. 정보 처리 방식이 크게 달라지는 경우(예: 새로운 정보 수집)에는 시행 전에 앱 업데이트 안내나 이 페이지를 통해 미리 알립니다.</p>
-
-<p class="meta">시행일: 2026년 11월 25일</p>
+<h3>3. 개인정보의 이용 목적</h3>
+<p>운영자는 「문제 보내기」와 문의로 받은 정보를 문제 확인·해결과 문의 답변에만 씁니다. 광고, 마케팅, 이용자 분석, 다른 정보와의 결합에는 쓰지 않습니다.</p>
+<h3>4. 기기 안 처리와 외부 통신</h3>
+<h4>4-1. 이용자의 글·파일 처리</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>기능</th>
+<th>처리 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>책 파일 읽기(TXT·EPUB·PDF·만화)</td>
+<td>기기 안</td>
+</tr>
+<tr>
+<td>읽어 주기(Android)</td>
+<td>기기에 설치된 음성 엔진(Samsung·Google 등)으로 합성합니다. 앱이 책의 글을 직접 인터넷으로 보내지 않습니다. 다만 목소리 목록에서 「(인터넷)」이 붙은 목소리를 고르거나 음성 엔진 설정에서 네트워크 음성을 쓰면, 그 음성 엔진 제공자가 읽을 글을 자기 서버로 보내 처리할 수 있으며, 이는 그 제공자의 개인정보처리방침을 따릅니다. 앱은 인터넷이 필요 없는 목소리를 목록 앞에 둡니다.</td>
+</tr>
+<tr>
+<td>읽어 주기(iOS)</td>
+<td>iOS·watchOS에 들어 있는 Apple 음성 합성으로 기기 안에서 읽습니다. 이용자가 허락한 경우 「내 목소리(Personal Voice)」를 기기 안에서 씁니다.</td>
+</tr>
+<tr>
+<td>AI 목소리(Android 시험 기능)</td>
+<td>기기 안</td>
+</tr>
+<tr>
+<td>만화 글자 인식·말풍선 찾기</td>
+<td>기기 안(Android: Google ML Kit, 기기 내 모델 / iOS: Apple 기기 내 기능)</td>
+</tr>
+<tr>
+<td>만화·웹 만화·동영상 자막 번역</td>
+<td>기기 안(Android: Google ML Kit 번역, 기기 내 Gemini Nano, 기기 내 Gemma 모델 / iOS: Apple 기기 내 번역)</td>
+</tr>
+<tr>
+<td>동영상 자막 받아쓰기</td>
+<td>기기 안(Android: SenseVoice·Whisper 모델 / iOS: Apple 기기 내 음성 인식)</td>
+</tr>
+</tbody>
+</table></div>
+<h4>4-2. 앱이 인터넷에 연결하는 경우</h4>
+<p>아래 연결에서 상대 서버는 이용자의 IP 주소 등 일반적인 접속 정보를 받을 수 있습니다. 운영자는 이 정보를 받지 않습니다.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>연결</th>
+<th>언제</th>
+<th>보내는 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hugging Face(huggingface.co와 그 전송망)</td>
+<td>Android에서 동영상 자막 모델이나 만화 번역 모델을 처음 받을 때</td>
+<td>파일 요청만 (이용자의 글은 보내지 않음)</td>
+</tr>
+<tr>
+<td>GitHub Pages(jwss-lee.github.io)</td>
+<td>번역 모델을 받을 주소 목록을 읽을 때, 체험용 데모 만화와 이 방침을 열 때</td>
+<td>파일 요청만</td>
+</tr>
+<tr>
+<td>Google ML Kit (Android)</td>
+<td>번역 언어 팩·글자 인식 모델을 받을 때, ML Kit가 진단 정보를 보낼 때(4-3)</td>
+<td>모델 요청, 진단 정보</td>
+</tr>
+<tr>
+<td>Apple (iOS)</td>
+<td>음성·번역 모델을 받을 때, iCloud 동기화</td>
+<td>Apple이 처리</td>
+</tr>
+<tr>
+<td>Google Play / App Store 결제</td>
+<td>이용권을 사거나 복원할 때</td>
+<td>Google·Apple이 처리 (결제 정보는 운영자에게 오지 않음)</td>
+</tr>
+<tr>
+<td>Google Play 인앱 리뷰 / App Store 별점</td>
+<td>별점 창을 띄울 때</td>
+<td>Google·Apple이 처리</td>
+</tr>
+<tr>
+<td>青空文庫(aozora.gr.jp), 위키문헌(ko.wikisource.org)</td>
+<td>이용자가 고른 저작권 만료 작품을 받을 때</td>
+<td>작품 파일 요청</td>
+</tr>
+<tr>
+<td>이용자가 입력하거나 고른 웹 사이트</td>
+<td>웹 만화 보기, 웹 페이지 듣기, 바로가기의 새 화 확인</td>
+<td>일반 웹 브라우저와 같은 요청과 그 사이트의 쿠키</td>
+</tr>
+<tr>
+<td>같은 와이파이의 PC</td>
+<td>이용자가 「와이파이로 보내기」를 켰을 때만, 기기 안 작은 웹 서버로 파일을 받음</td>
+<td>같은 망 안에서만</td>
+</tr>
+</tbody>
+</table></div>
+<h4>4-3. 앱에 포함된 외부 SDK</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>SDK</th>
+<th>제공자</th>
+<th>처리하는 정보</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ML Kit(글자 인식, 번역, 언어 판별, GenAI Prompt) — Android</td>
+<td>Google</td>
+<td>Google의 공개 문서에 따르면 기기 정보(제조사·모델·OS), 앱 정보(패키지 이름·버전), 설치별 식별값(기능에 따라 기기 식별값), 성능 지표, 기능 설정, 입출력 크기, 이벤트·오류 코드, 사용한 언어를 진단·사용 분석 목적으로 수집하며, HTTPS로 암호화해 보내고 제3자에게 넘기지 않습니다. 이 목록에 이용자의 글이나 그림은 들어 있지 않습니다. 자세한 내용은 Google의 ML Kit 데이터 공개 문서(developers.google.com/ml-kit/android-data-disclosure)를 참고하세요.</td>
+</tr>
+<tr>
+<td>Google Play 결제 라이브러리, Google Play 인앱 리뷰 — Android</td>
+<td>Google</td>
+<td>구매와 리뷰 창 처리 (Google 개인정보처리방침을 따름)</td>
+</tr>
+<tr>
+<td>ONNX Runtime, sherpa-onnx, llama.cpp — Android</td>
+<td>오픈소스</td>
+<td>기기 안에서만 실행</td>
+</tr>
+</tbody>
+</table></div>
+<p>운영자는 개인정보를 제3자에게 제공하지 않으며, 개인정보 처리를 위탁하지 않습니다. 위 SDK와 플랫폼 기능은 각 제공자가 자기 방침에 따라 처리합니다.</p>
+<h3>5. 보유·이용 기간과 파기</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>정보</th>
+<th>보유 기간</th>
+<th>파기 방법</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「문제 보내기」·문의로 받은 메일</td>
+<td>문제 해결과 답변이 끝난 뒤 1년</td>
+<td>메일함에서 영구 삭제</td>
+</tr>
+<tr>
+<td>기기 안 정보</td>
+<td>이용자가 지우거나 앱을 삭제할 때까지</td>
+<td>앱 삭제 또는 앱 안 삭제 기능</td>
+</tr>
+<tr>
+<td>Android 기기 안 문제 보고서 임시 파일</td>
+<td>만든 뒤 7일</td>
+<td>앱이 자동 삭제</td>
+</tr>
+</tbody>
+</table></div>
+<p>결제 기록 등 법령에 따라 보관해야 하는 정보는 결제를 처리한 Google·Apple이 보관하며, 운영자는 결제 기록을 따로 보관하지 않습니다.</p>
+<h3>6. 기기 권한과 사용 목적</h3>
+<h4>Android</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>권한</th>
+<th>사용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>인터넷, 네트워크 상태</td>
+<td>4-2의 연결, 데이터 요금이 드는 망에서 새 화 확인을 하지 않기 위해</td>
+</tr>
+<tr>
+<td>로컬 네트워크</td>
+<td>「와이파이로 보내기」로 같은 망의 PC에서 파일 받기 (기능을 켤 때 요청)</td>
+</tr>
+<tr>
+<td>알림</td>
+<td>읽어 주기 재생 알림(재생·멈춤 조작)</td>
+</tr>
+<tr>
+<td>포그라운드 서비스(미디어 재생), 화면 꺼짐 방지</td>
+<td>화면을 꺼도 읽어 주기를 계속하기 위해</td>
+</tr>
+<tr>
+<td>진동</td>
+<td>수면 타이머 알림 진동</td>
+</tr>
+</tbody>
+</table></div>
+<h4>iOS</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>권한</th>
+<th>사용 목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Face ID</td>
+<td>잠근 책과 폴더를 열 때 본인 확인</td>
+</tr>
+<tr>
+<td>로컬 네트워크</td>
+<td>같은 와이파이의 PC에서 책 파일 받기</td>
+</tr>
+<tr>
+<td>내 목소리(Personal Voice)</td>
+<td>이용자가 원할 때 내 목소리로 읽어 주기</td>
+</tr>
+<tr>
+<td>iCloud</td>
+<td>서재·읽은 위치 동기화</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>파일·사진·동영상은 이용자가 시스템의 파일 선택 창이나 사진 선택 창에서 고른 것에만 접근합니다. 저장소나 사진 보관함 전체에 접근하는 권한을 요청하지 않습니다.</li>
+<li>앱 잠금은 기기의 생체 인증 기능을 쓰며, 앱은 생체 정보에 접근하지 않습니다.</li>
+<li>위치, 연락처, 카메라, 마이크, 광고 식별자 권한은 요청하지 않습니다.</li>
+</ul>
+<h3 id="rights">7. 이용자의 권리와 행사 방법 (삭제 요청 포함)</h3>
+<ul>
+<li>이용자는 운영자가 받은 정보(「문제 보내기」·문의 메일)의 열람, 정정, 삭제, 처리 정지를 언제든지 요청할 수 있습니다. <a href="mailto:giveing7777@gmail.com">giveing7777@gmail.com</a> 으로 요청하면 지체 없이, 늦어도 10일 안에 처리하고 결과를 알려 드립니다.</li>
+<li>기기 안 정보는 앱에서 책·기록을 지우거나 앱을 삭제해 직접 지울 수 있습니다. 「만든 자막 지우기」, 「목록에서 빼기」 등 기능별 삭제도 제공합니다.</li>
+<li>Google 백업에 들어간 앱 정보는 Android 설정의 Google 백업 메뉴에서, iCloud 정보는 iPhone 설정 &gt; [이름] &gt; iCloud &gt; 저장 공간 관리에서 지울 수 있습니다.</li>
+<li>앱에는 계정이 없으므로 계정 삭제 절차는 없습니다. 운영자가 가진 정보의 삭제는 위 이메일로 요청해 주세요.</li>
+</ul>
+<p><strong>EU·EEA 이용자(GDPR)</strong>: 이용자는 접근권, 정정권, 삭제권, 처리 제한권, 이동권, 반대권, 동의 철회권을 가지며, 거주국 개인정보 감독기관에 민원을 제기할 수 있습니다. 운영자가 「문제 보내기」·문의 정보를 처리하는 법적 근거는 이용자의 요청에 답하기 위한 정당한 이익(GDPR 제6조 제1항 f호) 또는 이용자의 동의입니다. 이 정보는 대한민국에 있는 운영자가 메일 서비스(Gmail)로 받으므로 EU 밖으로 이전됩니다.</p>
+<h3>8. 아동의 개인정보</h3>
+<p>앱의 대상 연령은 만 16세 이상입니다. 운영자는 만 16세 미만 이용자의 개인정보를 알면서 수집하지 않습니다. 만 16세 미만 이용자가 「문제 보내기」나 문의로 정보를 보낸 사실을 알게 되면 지체 없이 삭제합니다. 법정대리인은 위 문의처로 열람·삭제를 요청할 수 있습니다.</p>
+<h3>9. 개인정보의 안전성 확보 조치</h3>
+<ul>
+<li>운영자는 서버를 두지 않아 이용자 데이터를 한곳에 모아 보관하지 않습니다.</li>
+<li>앱이 인터넷에서 받는 모델·작품·설정 파일은 HTTPS로 받습니다. 「와이파이로 보내기」는 같은 망 안에서만, 이용자가 켰을 때만 열립니다.</li>
+<li>문의 메일은 운영자 본인만 접근할 수 있게 보관합니다.</li>
+</ul>
+<h3>10. 개인정보 보호책임자</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>성명</td>
+<td>이제우(LEE JEAWOO)</td>
+</tr>
+<tr>
+<td>직위</td>
+<td>대표</td>
+</tr>
+<tr>
+<td>연락처</td>
+<td><a href="mailto:giveing7777@gmail.com">giveing7777@gmail.com</a> / <a href="tel:+821058904282">+82 10-5890-4282</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>개인정보 침해에 관한 상담은 개인정보침해신고센터(privacy.kisa.or.kr, 국번 없이 118), 개인정보분쟁조정위원회(kopico.go.kr, 1833-6972), 대검찰청(spo.go.kr, 국번 없이 1301), 경찰청 사이버수사국(ecrm.police.go.kr, 국번 없이 182)에 문의할 수 있습니다.</p>
+<h3>11. 방침의 변경</h3>
+<p>이 방침을 바꾸면 시행 7일 전부터 이 페이지와 앱 업데이트 안내로 알립니다. 이용자 권리에 중요한 변경은 30일 전에 알립니다.</p>
+<ul>
+<li>시행일: 2026년 12월 18일</li>
+<li>이전 방침: 2026년 11월 25일 시행본</li>
+</ul>
 </section>
 
 <hr>
 
-<!-- ===================== English ===================== -->
 <section id="en" lang="en">
 <h2>English</h2>
-
-<div class="summary">
-  <strong>In short</strong>
-  <ul>
-    <li>Hearbook has no servers. The developer does not collect any personal data.</li>
-    <li>There is no account or sign-in, and no advertising, analytics or tracking tools.</li>
-    <li>Your books and reading records are stored only on your devices and in your own iCloud.</li>
-    <li>Read-aloud and text recognition happen on your device; the text of your books is never sent over the internet.</li>
-  </ul>
-</div>
-
-<p>This policy applies to “Hearbook” (the “App”), an iPhone, iPad and Apple Watch app made by the individual developer JEAWOO LEE (the “Developer”).</p>
-
-<h3>1. Data we collect</h3>
-<p>The Developer does not collect, store or transmit any personal data through the App. The Developer runs no servers for the App, there is no sign-up or sign-in, and the App contains no advertising, analytics or tracking tools or third-party SDKs. The App does not track you across apps or websites owned by other companies.</p>
-<p>The only exception is when you choose to contact the Developer yourself (see section 7).</p>
-
-<h3>2. Data stored on your device</h3>
-<p>To work, the App stores the following on your device. None of it is sent to the Developer.</p>
 <ul>
-  <li>Book files you import (TXT, EPUB, PDF, comic and image files)</li>
-  <li>Your library, reading positions, bookmarks, highlights and notes, and folders</li>
-  <li>Display and read-aloud settings, pronunciation dictionary and phrases to skip</li>
-  <li>How much free read-aloud time you have used today (for the one-hour daily allowance) and whether you own the Lifetime Pass</li>
-  <li>Error logs: crash and hang diagnostics that iOS (MetricKit) delivers to the App, and a recent read-aloud log. Only recent entries are kept, on the device, and they are included in a report only if you use “Report a Problem”.</li>
+<li>Effective date: December 18, 2026</li>
+<li>Applies to: the Android app “Hearbook” (package <code>com.jwss.hearbook</code>) and the iPhone, iPad and Apple Watch app “Hearbook” (the “App”)</li>
 </ul>
-<p>Deleting the App deletes this on-device data.</p>
-
-<h3>3. iCloud sync</h3>
+<h3>Summary</h3>
 <ul>
-  <li>Your library, reading positions, bookmarks, highlights and notes, and settings are kept in sync across devices signed in to the same Apple Account through your own iCloud (CloudKit private database and iCloud key-value storage).</li>
-  <li>Shortcuts to web comics and web novels that you add to your library (name and address) are part of the library and sync with it. Your recently viewed web pages and saved translations stay on the device and are not synced.</li>
-  <li>Book files stay on the device by default. They are uploaded to your own iCloud Drive only if you turn on “Also upload book files to iCloud” in Settings &gt; Sync; turning it off moves them back to the device and removes them from iCloud.</li>
-  <li>This data lives in your own iCloud storage operated by Apple; the Developer cannot view or access it. It is governed by Apple’s Privacy Policy and the iCloud Terms and Conditions.</li>
-  <li>You can turn off iCloud for Hearbook in iPhone Settings &gt; [your name] &gt; iCloud, or delete Hearbook’s data under Manage Storage.</li>
+<li>We run no servers for the App. There is no sign-up or login.</li>
+<li>The App contains no advertising, analytics or tracking tools.</li>
+<li>Books, comics and videos you open, and your reading history, stay on your device (on iOS, also in your own iCloud). They are not sent to us.</li>
+<li>Reading aloud (text-to-speech), text recognition, comic translation, and video subtitle transcription and translation run on your device. On Android, however, if you choose a voice that needs the internet, that speech engine’s provider (for example Google) may receive the text to be read (Section 4).</li>
+<li>We receive information about you only when you contact us yourself, for example with “Send a problem report”, email or phone (Section 2).</li>
 </ul>
-
-<h3>4. Features processed on your device</h3>
+<h3>1. Who we are</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Business name</td>
+<td>ZEUS (제우스)</td>
+</tr>
+<tr>
+<td>Developer name</td>
+<td>ZEUS Soft</td>
+</tr>
+<tr>
+<td>Representative</td>
+<td>LEE JEAWOO (이제우)</td>
+</tr>
+<tr>
+<td>Business registration number</td>
+<td>245-01-04227</td>
+</tr>
+<tr>
+<td>Address</td>
+<td>123-dong 201-ho, 53 Jungang-gongwon-ro, Bundang-gu, Seongnam-si, Gyeonggi-do 13588, Republic of Korea</td>
+</tr>
+<tr>
+<td>Contact</td>
+<td><a href="mailto:giveing7777@gmail.com">giveing7777@gmail.com</a> / <a href="tel:+821058904282">+82 10-5890-4282</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. Information we process and how we get it</h3>
+<h4>2-1. Information we collect</h4>
+<p>We do not automatically collect personal information through the App. We only receive what you choose to send:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>What</th>
+<th>How</th>
+<th>Required?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You send a report with “Send a problem report”</td>
+<td>Your email address (as sent by your mail app), your description, device model, OS version, app version, number of books, free storage, display language, plan type and, if you choose, app crash/freeze records and recent app logs</td>
+<td>The App creates the report file on your device and hands it to your mail app (or another sharing method you pick). Nothing is sent until you send it yourself.</td>
+<td>Optional</td>
+</tr>
+<tr>
+<td>You contact us by email or phone</td>
+<td>Your email address or phone number and your message</td>
+<td>You send it</td>
+<td>Optional</td>
+</tr>
+</tbody>
+</table></div>
 <ul>
-  <li><strong>Read-aloud</strong>: text is spoken by Apple’s speech synthesis built into iOS and watchOS, on the device. Sound effects and text polishing are also processed on the device. If you allow it, your Personal Voice can be used, also only on the device.</li>
-  <li><strong>Text recognition and comic panel detection</strong>: extracting text from images and finding panels and speech balloons use Apple’s on-device frameworks.</li>
-  <li><strong>Face ID lock</strong>: when you open a book or folder you locked, iOS checks your identity and the App receives only success or failure. The App never receives face or fingerprint data.</li>
-  <li><strong>Apple Watch</strong>: remote commands, books you send and reading positions travel directly between your paired iPhone and Apple Watch using Apple’s device-to-device communication and are never sent to the Developer.</li>
+<li>Reports are designed not to include the titles or text of what you were reading, or file names. On Android, Korean, Japanese and Chinese text in app logs is masked as “…”.</li>
+<li>You can choose what goes into a report before sending it.</li>
 </ul>
-
-<h3>5. Send from Computer over Wi-Fi (local network)</h3>
-<p>Only while this screen is open, a small web server runs on your iPhone or iPad so that a browser on a computer on the same Wi-Fi (local network) can send book files to it. Nothing goes through the internet or any outside server, and the server stops when you close the screen. By default, a one-time 4-digit code shown on screen is required to send files. The iOS “Local Network” permission is used only for this feature.</p>
-
-<h3>6. Importing files and linked folders</h3>
-<p>The App accesses only the files and folders you pick or link in the iOS Files interface. Files in other storage such as iCloud Drive, Google Drive, OneDrive or a NAS are opened through the provider’s app via iOS, and that provider’s own policy applies to its service.</p>
-
-<h3>7. Report a Problem and contacting us</h3>
+<h4>2-2. Information stored only on your device (not sent to us)</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Files you import (TXT, EPUB, PDF, comic archives, images)</td>
+<td>Reading and reading aloud</td>
+</tr>
+<tr>
+<td>Library, reading positions, bookmarks, highlights and notes, folders, recently opened books</td>
+<td>Resuming where you left off</td>
+</tr>
+<tr>
+<td>Display and reading-aloud settings, pronunciation dictionary, translation glossary</td>
+<td>App settings</td>
+</tr>
+<tr>
+<td>A random device identifier created on the device, and the device name (from device settings or the model name)</td>
+<td>Keeping reading positions per device</td>
+</tr>
+<tr>
+<td>Video list (file location, name, length, size, resume position, content fingerprint) and generated subtitles and translations</td>
+<td>Video subtitles</td>
+</tr>
+<tr>
+<td>Web comic and web page shortcuts, recent addresses, cookies of the in-app browser</td>
+<td>Web comics, new-episode checks</td>
+</tr>
+<tr>
+<td>Comic translation results</td>
+<td>Avoiding re-translation</td>
+</tr>
+<tr>
+<td>Free time used today, first-use date, plan status</td>
+<td>Free time and plan checks</td>
+</tr>
+<tr>
+<td>App crash records</td>
+<td>Used only if you add them to a problem report</td>
+</tr>
+</tbody>
+</table></div>
 <ul>
-  <li>Settings &gt; About &gt; “Report a Problem” creates a single text file on your device and opens the iOS share sheet. You decide whether and where to send it; the App never sends it automatically.</li>
-  <li>The report contains your device model, iOS version, App version, free storage space, the number of books in your library, App error and hang logs, a recent read-aloud log (which may include fragments of sentences being read), and anything you write. You can review it before sending.</li>
-  <li>If you email a report or question, the Developer uses your email address and message only to reply and fix the problem, and deletes them without delay once that purpose is fulfilled. You can ask for deletion at any time using the contact below.</li>
+<li>Videos are played from their original location. The App can access only files you pick.</li>
+<li>Deleting the App deletes this information.</li>
 </ul>
-
-<h3>8. In-app purchase</h3>
-<p>Payment for the Lifetime Pass is handled by Apple’s App Store. The Developer does not receive your name, contact details or payment information. Ownership is verified on your device with Apple StoreKit. Purchase and refund data is governed by Apple’s Privacy Policy. Apple may also provide the Developer, through App Store Connect, with sales counts, per-country statistics, and aggregated usage statistics and crash reports from users who chose to share them with app developers. Apple collects and processes this information, and it does not allow the Developer to identify individual users.</p>
-
-<h3>9. Sharing, processors and international transfers</h3>
-<p>Because the Developer collects no personal data, none is shared with third parties, entrusted to processors or transferred abroad by the Developer. Data handled through iCloud and the App Store is processed between you and Apple under Apple’s policies.</p>
-
-<h3>10. Children</h3>
-<p>The App does not collect personal data from anyone, including children. If a child contacts the Developer by email, the Developer keeps the information only as long as needed to reply and deletes it immediately at a parent’s or guardian’s request.</p>
-
-<h3>11. Your rights</h3>
-<p>Because the App’s data is on your devices and in your own iCloud, you can view, change and delete it yourself (by deleting the App, managing backup files, or managing iCloud storage). For anything you have emailed to the Developer, you can request access, correction, deletion or restriction using the contact below.</p>
-
-<h3>12. Contact</h3>
+<h4>2-3. Information stored in your own cloud</h4>
 <ul>
-  <li>Developer and privacy contact: JEAWOO LEE (individual developer)</li>
-  <li>Email: <a href="mailto:giveing7777@gmail.com">giveing7777@gmail.com</a></li>
+<li><strong>Android</strong>: if device backup is on, App settings and library data (such as reading positions) may be included in your own Google account backup. Book files are excluded. Google operates this backup and we cannot access it.</li>
+<li><strong>iOS</strong>: library, reading positions, bookmarks, highlights, notes and settings sync between devices using the same Apple ID through your own iCloud (CloudKit private database and iCloud key-value store). Book files are uploaded to your iCloud Drive only if you turn on “Upload book files to iCloud” in Settings. This is governed by Apple’s privacy policy and we cannot access it.</li>
+<li>Backup files you create yourself are saved only where you choose and are not sent to us.</li>
 </ul>
-
-<h3>13. Changes to this policy</h3>
-<p>If this policy changes, the new version will be posted on this page with a new effective date. If the way data is handled changes materially (for example, any new data collection), you will be told in advance through the App’s update notes or this page.</p>
-
-<p class="meta">Effective date: November 25, 2026</p>
+<h3>3. Why we use information</h3>
+<p>We use problem reports and messages only to investigate and fix problems and to answer you. We do not use them for advertising, marketing or profiling, and we do not combine them with other data.</p>
+<h3>4. On-device processing and network connections</h3>
+<h4>4-1. Processing your text and files</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>How it is processed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opening books (TXT, EPUB, PDF, comics)</td>
+<td>On the device</td>
+</tr>
+<tr>
+<td>Reading aloud (Android)</td>
+<td>Synthesized by the speech engine installed on your device (for example Samsung or Google). The App itself does not send your book text over the internet. If you pick a voice marked “(internet)”, or your speech engine is set to use network voices, the engine provider may send the text to its servers under its own privacy policy. The App lists offline voices first.</td>
+</tr>
+<tr>
+<td>Reading aloud (iOS)</td>
+<td>Apple speech synthesis built into iOS and watchOS, on the device. If you allow it, Personal Voice is used on the device.</td>
+</tr>
+<tr>
+<td>AI voices (Android, experimental)</td>
+<td>On the device</td>
+</tr>
+<tr>
+<td>Comic text recognition and speech-bubble detection</td>
+<td>On the device (Android: Google ML Kit and on-device models / iOS: Apple on-device features)</td>
+</tr>
+<tr>
+<td>Comic, web comic and video subtitle translation</td>
+<td>On the device (Android: Google ML Kit translation, on-device Gemini Nano, on-device Gemma model / iOS: Apple on-device translation)</td>
+</tr>
+<tr>
+<td>Video subtitle transcription</td>
+<td>On the device (Android: SenseVoice and Whisper models / iOS: Apple on-device speech recognition)</td>
+</tr>
+</tbody>
+</table></div>
+<h4>4-2. When the App connects to the internet</h4>
+<p>In these connections the other server may receive standard connection data such as your IP address. We do not receive it.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Connection</th>
+<th>When</th>
+<th>What is sent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hugging Face (huggingface.co and its CDN)</td>
+<td>On Android, the first download of video subtitle models or the comic translation model</td>
+<td>File requests only (never your text)</td>
+</tr>
+<tr>
+<td>GitHub Pages (jwss-lee.github.io)</td>
+<td>Reading the list of model download addresses, opening the demo comic and this policy</td>
+<td>File requests only</td>
+</tr>
+<tr>
+<td>Google ML Kit (Android)</td>
+<td>Downloading language packs and recognition models; diagnostics sent by ML Kit (4-3)</td>
+<td>Model requests, diagnostics</td>
+</tr>
+<tr>
+<td>Apple (iOS)</td>
+<td>Downloading speech and translation models, iCloud sync</td>
+<td>Handled by Apple</td>
+</tr>
+<tr>
+<td>Google Play / App Store purchases</td>
+<td>Buying or restoring a plan</td>
+<td>Handled by Google or Apple (payment details never reach us)</td>
+</tr>
+<tr>
+<td>Google Play in-app review / App Store rating</td>
+<td>Showing the rating prompt</td>
+<td>Handled by Google or Apple</td>
+</tr>
+<tr>
+<td>Aozora Bunko (aozora.gr.jp), Korean Wikisource (ko.wikisource.org)</td>
+<td>Downloading public-domain works you choose</td>
+<td>Requests for those files</td>
+</tr>
+<tr>
+<td>Websites you enter or choose</td>
+<td>Viewing web comics, listening to web pages, checking shortcuts for new episodes</td>
+<td>Normal browser requests and that site’s cookies</td>
+</tr>
+<tr>
+<td>A PC on the same Wi-Fi</td>
+<td>Only while you use “Send over Wi-Fi”; files are received by a small web server on the device</td>
+<td>Within your local network only</td>
+</tr>
+</tbody>
+</table></div>
+<h4>4-3. Third-party SDKs in the App</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>SDK</th>
+<th>Provider</th>
+<th>What it processes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ML Kit (text recognition, translation, language identification, GenAI Prompt) — Android</td>
+<td>Google</td>
+<td>According to Google’s public documentation: device information (maker, model, OS), app information (package name, version), per-installation identifiers (and, for some features, a device identifier), performance metrics, feature configuration, input/output sizes, event and error codes, and languages used. Google collects these for diagnostics and usage analytics, encrypts them in transit over HTTPS and does not share them with third parties. The list does not include your text or images. See Google’s ML Kit data disclosure (developers.google.com/ml-kit/android-data-disclosure).</td>
+</tr>
+<tr>
+<td>Google Play Billing Library, Google Play In-App Review — Android</td>
+<td>Google</td>
+<td>Purchases and the rating prompt (Google’s privacy policy applies)</td>
+</tr>
+<tr>
+<td>ONNX Runtime, sherpa-onnx, llama.cpp — Android</td>
+<td>Open source</td>
+<td>Run only on the device</td>
+</tr>
+</tbody>
+</table></div>
+<p>We do not provide personal information to third parties, and we do not outsource its processing. The SDKs and platform features above are handled by their providers under their own policies.</p>
+<h3>5. Retention and deletion</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Information</th>
+<th>Retention</th>
+<th>How it is deleted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Problem reports and messages we receive</td>
+<td>1 year after the issue is resolved and answered</td>
+<td>Permanently deleted from the mailbox</td>
+</tr>
+<tr>
+<td>On-device information</td>
+<td>Until you delete it or uninstall the App</td>
+<td>Uninstall or in-app deletion</td>
+</tr>
+<tr>
+<td>Temporary report files on Android devices</td>
+<td>7 days after creation</td>
+<td>Deleted automatically by the App</td>
+</tr>
+</tbody>
+</table></div>
+<p>Records that must be kept by law, such as payment records, are kept by Google or Apple, which process payments. We do not keep separate payment records.</p>
+<h3>6. Device permissions</h3>
+<h4>Android</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Internet, network state</td>
+<td>The connections in Section 4-2; not checking for new episodes on metered networks</td>
+</tr>
+<tr>
+<td>Local network</td>
+<td>Receiving files from a PC on the same Wi-Fi with “Send over Wi-Fi” (requested when you turn it on)</td>
+</tr>
+<tr>
+<td>Notifications</td>
+<td>Playback notification with play/pause controls</td>
+</tr>
+<tr>
+<td>Foreground service (media playback), wake lock</td>
+<td>Keep reading aloud with the screen off</td>
+</tr>
+<tr>
+<td>Vibrate</td>
+<td>Sleep timer feedback</td>
+</tr>
+</tbody>
+</table></div>
+<h4>iOS</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Face ID</td>
+<td>Confirming it is you before opening locked books and folders</td>
+</tr>
+<tr>
+<td>Local network</td>
+<td>Receiving book files from a PC on the same Wi-Fi</td>
+</tr>
+<tr>
+<td>Personal Voice</td>
+<td>Reading aloud in your own voice, if you choose</td>
+</tr>
+<tr>
+<td>iCloud</td>
+<td>Syncing your library and reading positions</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The App accesses only files, photos and videos you pick in the system file or photo pickers. It does not request access to all of your storage or photo library.</li>
+<li>App lock uses the device’s biometric authentication; the App never accesses biometric data.</li>
+<li>The App does not request location, contacts, camera, microphone or advertising identifier permissions.</li>
+</ul>
+<h3 id="rights-en">7. Your rights and how to exercise them (including deletion requests)</h3>
+<ul>
+<li>You may at any time ask us to access, correct, delete or stop processing the information we received from you (problem reports and messages). Email <a href="mailto:giveing7777@gmail.com">giveing7777@gmail.com</a> and we will act on your request without delay, and in any case within 10 days, and let you know the result.</li>
+<li>You can delete on-device information yourself by removing books and history in the App or by uninstalling it. Feature-level deletion such as “Delete subtitles” and “Remove from list” is also available.</li>
+<li>You can delete App data in Google backup from your Android backup settings, and iCloud data in iPhone Settings &gt; [your name] &gt; iCloud &gt; Manage Storage.</li>
+<li>The App has no accounts, so there is no account deletion process. To delete information we hold, email us at the address above.</li>
+</ul>
+<p><strong>EU/EEA users (GDPR)</strong>: you have the rights of access, rectification, erasure, restriction of processing, data portability and objection, and the right to withdraw consent. You may also lodge a complaint with the data protection authority in your country. Our legal basis for processing problem reports and messages is our legitimate interest in answering your request (Art. 6(1)(f) GDPR) or your consent. Because we are located in the Republic of Korea and receive email through Gmail, this information is transferred outside the EU.</p>
+<h3>8. Children</h3>
+<p>The App is intended for users aged 16 and over. We do not knowingly collect personal information from anyone under 16. If we learn that a user under 16 has sent us information through a problem report or message, we will delete it without delay. Parents or legal guardians may contact us at the address above to access or delete such information.</p>
+<h3>9. Security</h3>
+<ul>
+<li>We run no servers, so we do not hold user data centrally.</li>
+<li>Model, book and configuration files the App downloads are fetched over HTTPS. “Send over Wi-Fi” is available only within your local network and only while you turn it on.</li>
+<li>Messages we receive are kept so that only the operator can access them.</li>
+</ul>
+<h3>10. Privacy officer</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name</td>
+<td>LEE JEAWOO (이제우)</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>Representative</td>
+</tr>
+<tr>
+<td>Contact</td>
+<td><a href="mailto:giveing7777@gmail.com">giveing7777@gmail.com</a> / <a href="tel:+821058904282">+82 10-5890-4282</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>11. Changes to this policy</h3>
+<p>We will announce changes on this page and in App update notes at least 7 days before they take effect, and at least 30 days in advance for significant changes affecting your rights.</p>
+<ul>
+<li>Effective date: December 18, 2026</li>
+<li>Previous version: effective November 25, 2026</li>
+</ul>
 </section>
 
-<footer>© 2026 JEAWOO LEE · <a href="index.html">Hearbook 지원 · Support</a></footer>
+<footer>© 2026 ZEUS (ZEUS Soft) · <a href="index.html">Hearbook 지원 · Support</a></footer>
 </main>
 </body>
 </html>
